@@ -1,6 +1,6 @@
 # Context
 
-This repo exists because of a conversation with you, Justin.
+This repo exists because of a conversation with you, Subject 1.
 
 You'd run co-occurrence work against a large private profile dataset. The work lived in private files. There was nowhere public to point at for anyone who wanted to do similar work.
 
