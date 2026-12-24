@@ -15,19 +15,19 @@ Each entry in `data/hexagrams.json` has these fields. Status of each:
 | `human_design_gate` | filled (equal to `id`; HD gates use the same 64-position King Wen numbering) |
 | `i_ching_name_pinyin` | filled (toned pinyin romanization of the King Wen hexagram name; factual transliteration of ancient Chinese, public domain) |
 | `name` | not accepted without Gene Keys Publishing's blessing (see below) |
-| `codon` | needs canonical fill |
-| `amino_acid` | needs canonical fill |
+| `codon` | filled (follows from the hexagram's lines, see below) |
+| `amino_acid` | filled (standard genetic code translation of `codon`) |
 | `programming_partner_id` | filled (line-inverted opposite, cross-checked against the published pair list, 2026-07-01) |
-| `codon_ring_id` | needs canonical fill |
+| `codon_ring_id` | filled (id in `data/codon-rings.json`) |
 
 ## Source guidance
 
 - **Hexagram names (`name`).** This is the canonical Gene Keys name from Rudd's published material (e.g., "Beauty", "Unity", "Innocence"). Individually the words are ordinary English; the *curated list of 64* is plausibly Rudd's creative selection and therefore his IP. We don't accept PRs that fill `name` from a third-party transcription. The field stays null until Gene Keys Publishing communicates explicit permission to redistribute the list under CC0, or until a contributor produces a clearly-independent list with a different editorial justification. If you have a path to that permission, open an issue first.
-- **Codon and amino acid mappings.** Cross-reference Rudd's *The Gene Keys* (2013) appendix material against canonical genetic code tables. The codon mapping follows the I Ching to DNA correspondence specific to the Gene Keys system; arbitrary genetic code tables do not produce the same mapping.
+- **Codon and amino acid mappings.** Each gate's amino acid is that of its codon ring (below), and `codon` encodes it under the standard genetic code ([NCBI translation table 1](https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi)). The codon itself follows from the hexagram's six lines ([King Wen trigram table](https://en.wikipedia.org/wiki/Hexagram_(I_Ching))): lines 1-2, 3-4 and 5-6 are codon positions 1 to 3, with yang yang A, yang yin C, yin yang G, yin yin T, lower line first. We found no published statement of this rule. It was derived: among every way of pairing the lines and assigning the bases, it is the only one that reproduces all 64 published amino acids. `examples/validate.py` enforces it.
 - **I Ching number cross-reference.** The King Wen sequence is the standard. Note whether the Gene Keys numbering follows King Wen directly or applies a transformation; cite the source.
 - **Human Design gate cross-reference.** Standard mapping is GK number equals HD gate number. Verify against Jovian Archive before committing.
 - **Programming partner pairs.** 32 pairs across the 64 hexagrams. Defined in the Gene Keys 21-day Activation course material and in *The Codon Rings* (Rudd, 2018).
-- **Codon rings.** 22 rings, defined in *The Codon Rings* (Rudd, 2018).
+- **Codon rings.** 22 rings. Names and gate membership come from Gene Keys Publishing's [codon ring page](https://genekeys.com/resource/codon-rings/) (retrieved 2026-12-24); its [overview](https://genekeys.com/codon-rings/) describes the Ring of Secrets as a ring within a ring. Ring ids are this repo's own, ordered by lowest gate. Names and membership only: the text about each ring is Rudd's and stays out.
 
 ## PR conventions
 

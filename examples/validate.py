@@ -20,6 +20,38 @@ ROOT = Path(__file__).resolve().parent.parent
 SCHEMAS = ROOT / "schemas"
 DATA = ROOT / "data"
 
+# Standard genetic code, NCBI translation table 1, codons in TCAG order.
+CODONS = [a + b + c for a in "TCAG" for b in "TCAG" for c in "TCAG"]
+TRANSLATE = dict(zip(CODONS, "FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG"))
+AMINO_ACIDS = {
+    "A": "Alanine", "C": "Cysteine", "D": "Aspartic acid", "E": "Glutamic acid",
+    "F": "Phenylalanine", "G": "Glycine", "H": "Histidine", "I": "Isoleucine",
+    "K": "Lysine", "L": "Leucine", "M": "Methionine", "N": "Asparagine", "P": "Proline",
+    "Q": "Glutamine", "R": "Arginine", "S": "Serine", "T": "Threonine", "V": "Valine",
+    "W": "Tryptophan", "Y": "Tyrosine", "*": "Stop",
+}
+
+# King Wen numbers by trigram pair (en.wikipedia.org/wiki/Hexagram_(I_Ching)): rows
+# are the lower trigram, columns the upper, both in the TRIGRAMS order (heaven, lake,
+# flame, thunder, wind, water, mountain, earth). Lines read bottom up, 1 is yang.
+TRIGRAMS = ["111", "110", "101", "100", "011", "010", "001", "000"]
+KING_WEN = [
+    [1, 43, 14, 34, 9, 5, 26, 11],
+    [10, 58, 38, 54, 61, 60, 41, 19],
+    [13, 49, 30, 55, 37, 63, 22, 36],
+    [25, 17, 21, 51, 42, 3, 27, 24],
+    [44, 28, 50, 32, 57, 48, 18, 46],
+    [6, 47, 64, 40, 59, 29, 4, 7],
+    [33, 31, 56, 62, 53, 39, 52, 15],
+    [12, 45, 35, 16, 20, 8, 23, 2],
+]
+LINES = {n: TRIGRAMS[low] + TRIGRAMS[up]
+         for low, row in enumerate(KING_WEN) for up, n in enumerate(row)}
+# Lines 1-2, 3-4 and 5-6 give codon positions 1, 2 and 3. This is the one rule,
+# among every pairing and base assignment, that reproduces the published amino
+# acid of all 64 gene keys.
+BASES = {"11": "A", "10": "C", "01": "G", "00": "T"}
+
 SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
          "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
 
@@ -27,6 +59,45 @@ SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
 def unique_ids(items):
     dupes = [k for k, c in Counter(it["id"] for it in items).items() if c > 1]
     return f"duplicate ids: {sorted(dupes)}" if dupes else None
+
+
+def codons_match_lines(hexagrams):
+    bad = [h["id"] for h in hexagrams
+           if h.get("codon") != "".join(BASES[LINES[h["id"]][i:i + 2]] for i in (0, 2, 4))]
+    return f"codon does not follow from the hexagram's lines: {bad}" if bad else None
+
+
+def amino_acids_match_codons(hexagrams):
+    bad = [h["id"] for h in hexagrams
+           if h.get("amino_acid") != AMINO_ACIDS.get(TRANSLATE.get(h.get("codon")))]
+    return f"amino_acid is not the standard translation of codon: {bad}" if bad else None
+
+
+def codon_rings_match(hexagrams):
+    """hexagrams.json and codon-rings.json agree in both directions.
+
+    Ring membership is transcribed from the publisher and codons are derived from
+    line structure, so an amino acid that agrees on both sides is a real check.
+    """
+    with (DATA / "codon-rings.json").open() as f:
+        rings = {r["id"]: r for r in json.load(f)["rings"]}
+    if sorted(rings) != list(range(1, 23)):
+        return "codon-rings.json ids are not 1..22"
+    bad = []
+    for h in hexagrams:
+        home = [i for i, r in rings.items() if "within" not in r and h["id"] in r["gates"]]
+        if home != [h.get("codon_ring_id")]:
+            bad.append(f"gate {h['id']} codon_ring_id {h.get('codon_ring_id')}, listed in {home}")
+    amino = {h["id"]: h.get("amino_acid") for h in hexagrams}
+    for i, r in rings.items():
+        if any(amino[g] != r["amino_acid"] for g in r["gates"]):
+            bad.append(f"ring {i} is {r['amino_acid']}, its gates are not all that")
+        if "within" in r and not set(r["gates"]) <= set(rings[r["within"]]["gates"]):
+            bad.append(f"ring {i} is not inside ring {r['within']}")
+    outer = [r["amino_acid"] for r in rings.values() if "within" not in r]
+    if sorted(outer) != sorted(AMINO_ACIDS.values()):
+        bad.append("outer rings are not one per amino acid and stop")
+    return "; ".join(bad[:5]) if bad else None
 
 
 def sphere_count_matches(seq):
@@ -191,7 +262,11 @@ def validate_object(data_path, schema_path, invariants=()):
 
 def main():
     array_targets = [
-        (DATA / "hexagrams.json", SCHEMAS / "hexagram.schema.json", [unique_ids]),
+        (
+            DATA / "hexagrams.json",
+            SCHEMAS / "hexagram.schema.json",
+            [unique_ids, codons_match_lines, amino_acids_match_codons, codon_rings_match],
+        ),
     ]
     object_targets = [
         (
@@ -216,6 +291,8 @@ def main():
              gate_wheel_partners_opposite],
         )
     )
+    # its cross-checks against the gates run as hexagrams.json invariants
+    object_targets.append((DATA / "codon-rings.json", SCHEMAS / "codon-rings.schema.json", []))
     results = [validate_array(d, s, inv) for d, s, inv in array_targets]
     results += [validate_object(d, s, inv) for d, s, inv in object_targets]
     sys.exit(0 if all(results) else 1)
