@@ -1,0 +1,28 @@
+{
+  "id": "codon-rings",
+  "description": "The 22 Gene Keys codon rings. Ring names and gate membership are from genekeys.com/resource/codon-rings/ (retrieved 2026-12-24); amino_acid is the standard genetic code (NCBI translation table 1). The ids are this repo's own, ordered by each ring's lowest gate; they are not a published numbering. genekeys.com/codon-rings/ calls the Ring of Secrets a ring within a ring: its one gate, 12, also sits in the Ring of Trials, which is the codon_ring_id hexagrams.json carries.",
+  "rings": [
+    {"id": 1, "name": "Ring of Fire", "amino_acid": "Lysine", "gates": [1, 14]},
+    {"id": 2, "name": "Ring of Water", "amino_acid": "Phenylalanine", "gates": [2, 8]},
+    {"id": 3, "name": "Ring of Life & Death", "amino_acid": "Leucine", "gates": [3, 20, 23, 24, 27, 42]},
+    {"id": 4, "name": "Ring of Union", "amino_acid": "Valine", "gates": [4, 7, 29, 59]},
+    {"id": 5, "name": "Ring of Light", "amino_acid": "Threonine", "gates": [5, 9, 11, 26]},
+    {"id": 6, "name": "Ring of Alchemy", "amino_acid": "Glycine", "gates": [6, 40, 47, 64]},
+    {"id": 7, "name": "Ring of Humanity", "amino_acid": "Arginine", "gates": [10, 17, 21, 25, 38, 51]},
+    {"id": 8, "name": "Ring of Trials", "amino_acid": "Stop", "gates": [12, 33, 56]},
+    {"id": 9, "name": "Ring of Secrets", "amino_acid": "Stop", "gates": [12], "within": 8},
+    {"id": 10, "name": "Ring of Purification", "amino_acid": "Glutamine", "gates": [13, 30]},
+    {"id": 11, "name": "Ring of Seeking", "amino_acid": "Serine", "gates": [15, 39, 52, 53, 54, 58]},
+    {"id": 12, "name": "Ring of Prosperity", "amino_acid": "Cysteine", "gates": [16, 45]},
+    {"id": 13, "name": "Ring of Matter", "amino_acid": "Alanine", "gates": [18, 46, 48, 57]},
+    {"id": 14, "name": "Ring of Gaia", "amino_acid": "Isoleucine", "gates": [19, 60, 61]},
+    {"id": 15, "name": "Ring of Divinity", "amino_acid": "Proline", "gates": [22, 36, 37, 63]},
+    {"id": 16, "name": "Ring of Illusion", "amino_acid": "Aspartic acid", "gates": [28, 32]},
+    {"id": 17, "name": "Ring of No Return", "amino_acid": "Tyrosine", "gates": [31, 62]},
+    {"id": 18, "name": "Ring of Destiny", "amino_acid": "Asparagine", "gates": [34, 43]},
+    {"id": 19, "name": "Ring of Miracles", "amino_acid": "Tryptophan", "gates": [35]},
+    {"id": 20, "name": "Ring of Origin", "amino_acid": "Methionine", "gates": [41]},
+    {"id": 21, "name": "Ring of Illuminati", "amino_acid": "Glutamic acid", "gates": [44, 50]},
+    {"id": 22, "name": "Ring of the Whirlwind", "amino_acid": "Histidine", "gates": [49, 55]}
+  ]
+}
