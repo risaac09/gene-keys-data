@@ -27,7 +27,7 @@ Each entry in `data/hexagrams.json` has these fields. Status of each:
 - **I Ching number cross-reference.** The King Wen sequence is the standard. Note whether the Gene Keys numbering follows King Wen directly or applies a transformation; cite the source.
 - **Human Design gate cross-reference.** Standard mapping is GK number equals HD gate number. Verify against Jovian Archive before committing.
 - **Programming partner pairs.** 32 pairs across the 64 hexagrams. Defined in the Gene Keys 21-day Activation course material and in *The Codon Rings* (Rudd, 2018).
-- **Codon rings.** 22 rings. Names and gate membership come from Gene Keys Publishing's [codon ring page](https://genekeys.com/resource/codon-rings/) (retrieved 2026-12-24); its [overview](https://genekeys.com/codon-rings/) describes the Ring of Secrets as a ring within a ring. Ring ids are this repo's own, ordered by lowest gate. Names and membership only: the text about each ring is Rudd's and stays out.
+- **Codon rings.** 22 rings. Gate membership comes from Gene Keys Publishing's [codon ring page](https://genekeys.com/resource/codon-rings/) (retrieved 2026-12-24); its [overview](https://genekeys.com/codon-rings/) describes ring 9 (gate 12) as a ring within a ring, ring 8. Ring ids are this repo's own, ordered by lowest gate. Membership only: the 22 ring names are a curated list like the 64 key names, so `name` in `data/codon-rings.json` stays null on the same terms, and the text about each ring is Rudd's and stays out.
 
 ## PR conventions
 
