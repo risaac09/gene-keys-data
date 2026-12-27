@@ -9,12 +9,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Qián",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "AAA",
+    "amino_acid": "Lysine",
     "i_ching_number": 1,
     "human_design_gate": 1,
     "programming_partner_id": 2,
-    "codon_ring_id": null
+    "codon_ring_id": 1
   },
   {
     "id": 2,
@@ -26,12 +26,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Kūn",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TTT",
+    "amino_acid": "Phenylalanine",
     "i_ching_number": 2,
     "human_design_gate": 2,
     "programming_partner_id": 1,
-    "codon_ring_id": null
+    "codon_ring_id": 2
   },
   {
     "id": 3,
@@ -43,12 +43,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Zhūn",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CTC",
+    "amino_acid": "Leucine",
     "i_ching_number": 3,
     "human_design_gate": 3,
     "programming_partner_id": 50,
-    "codon_ring_id": null
+    "codon_ring_id": 3
   },
   {
     "id": 4,
@@ -60,12 +60,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Méng",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GTG",
+    "amino_acid": "Valine",
     "i_ching_number": 4,
     "human_design_gate": 4,
     "programming_partner_id": 49,
-    "codon_ring_id": null
+    "codon_ring_id": 4
   },
   {
     "id": 5,
@@ -77,12 +77,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Xū",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "ACC",
+    "amino_acid": "Threonine",
     "i_ching_number": 5,
     "human_design_gate": 5,
     "programming_partner_id": 35,
-    "codon_ring_id": null
+    "codon_ring_id": 5
   },
   {
     "id": 6,
@@ -94,12 +94,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Sòng",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GGA",
+    "amino_acid": "Glycine",
     "i_ching_number": 6,
     "human_design_gate": 6,
     "programming_partner_id": 36,
-    "codon_ring_id": null
+    "codon_ring_id": 6
   },
   {
     "id": 7,
@@ -111,12 +111,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Shī",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GTT",
+    "amino_acid": "Valine",
     "i_ching_number": 7,
     "human_design_gate": 7,
     "programming_partner_id": 13,
-    "codon_ring_id": null
+    "codon_ring_id": 4
   },
   {
     "id": 8,
@@ -128,12 +128,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Bǐ",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TTC",
+    "amino_acid": "Phenylalanine",
     "i_ching_number": 8,
     "human_design_gate": 8,
     "programming_partner_id": 14,
-    "codon_ring_id": null
+    "codon_ring_id": 2
   },
   {
     "id": 9,
@@ -145,12 +145,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Xiǎo Chù",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "ACA",
+    "amino_acid": "Threonine",
     "i_ching_number": 9,
     "human_design_gate": 9,
     "programming_partner_id": 16,
-    "codon_ring_id": null
+    "codon_ring_id": 5
   },
   {
     "id": 10,
@@ -162,12 +162,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Lǚ",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "AGA",
+    "amino_acid": "Arginine",
     "i_ching_number": 10,
     "human_design_gate": 10,
     "programming_partner_id": 15,
-    "codon_ring_id": null
+    "codon_ring_id": 7
   },
   {
     "id": 11,
@@ -179,12 +179,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Tài",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "ACT",
+    "amino_acid": "Threonine",
     "i_ching_number": 11,
     "human_design_gate": 11,
     "programming_partner_id": 12,
-    "codon_ring_id": null
+    "codon_ring_id": 5
   },
   {
     "id": 12,
@@ -196,12 +196,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Pǐ",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TGA",
+    "amino_acid": "Stop",
     "i_ching_number": 12,
     "human_design_gate": 12,
     "programming_partner_id": 11,
-    "codon_ring_id": null
+    "codon_ring_id": 8
   },
   {
     "id": 13,
@@ -213,12 +213,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Tóng Rén",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CAA",
+    "amino_acid": "Glutamine",
     "i_ching_number": 13,
     "human_design_gate": 13,
     "programming_partner_id": 7,
-    "codon_ring_id": null
+    "codon_ring_id": 10
   },
   {
     "id": 14,
@@ -230,12 +230,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Dà Yǒu",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "AAG",
+    "amino_acid": "Lysine",
     "i_ching_number": 14,
     "human_design_gate": 14,
     "programming_partner_id": 8,
-    "codon_ring_id": null
+    "codon_ring_id": 1
   },
   {
     "id": 15,
@@ -247,12 +247,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Qiān",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TCT",
+    "amino_acid": "Serine",
     "i_ching_number": 15,
     "human_design_gate": 15,
     "programming_partner_id": 10,
-    "codon_ring_id": null
+    "codon_ring_id": 11
   },
   {
     "id": 16,
@@ -264,12 +264,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Yù",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TGT",
+    "amino_acid": "Cysteine",
     "i_ching_number": 16,
     "human_design_gate": 16,
     "programming_partner_id": 9,
-    "codon_ring_id": null
+    "codon_ring_id": 12
   },
   {
     "id": 17,
@@ -281,12 +281,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Suí",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CGC",
+    "amino_acid": "Arginine",
     "i_ching_number": 17,
     "human_design_gate": 17,
     "programming_partner_id": 18,
-    "codon_ring_id": null
+    "codon_ring_id": 7
   },
   {
     "id": 18,
@@ -298,12 +298,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Gǔ",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GCG",
+    "amino_acid": "Alanine",
     "i_ching_number": 18,
     "human_design_gate": 18,
     "programming_partner_id": 17,
-    "codon_ring_id": null
+    "codon_ring_id": 13
   },
   {
     "id": 19,
@@ -315,12 +315,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Lín",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "ATT",
+    "amino_acid": "Isoleucine",
     "i_ching_number": 19,
     "human_design_gate": 19,
     "programming_partner_id": 33,
-    "codon_ring_id": null
+    "codon_ring_id": 14
   },
   {
     "id": 20,
@@ -332,12 +332,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Guān",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TTA",
+    "amino_acid": "Leucine",
     "i_ching_number": 20,
     "human_design_gate": 20,
     "programming_partner_id": 34,
-    "codon_ring_id": null
+    "codon_ring_id": 3
   },
   {
     "id": 21,
@@ -349,12 +349,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Shì Hé",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CGG",
+    "amino_acid": "Arginine",
     "i_ching_number": 21,
     "human_design_gate": 21,
     "programming_partner_id": 48,
-    "codon_ring_id": null
+    "codon_ring_id": 7
   },
   {
     "id": 22,
@@ -366,12 +366,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Bì",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CCG",
+    "amino_acid": "Proline",
     "i_ching_number": 22,
     "human_design_gate": 22,
     "programming_partner_id": 47,
-    "codon_ring_id": null
+    "codon_ring_id": 15
   },
   {
     "id": 23,
@@ -383,12 +383,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Bō",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TTG",
+    "amino_acid": "Leucine",
     "i_ching_number": 23,
     "human_design_gate": 23,
     "programming_partner_id": 43,
-    "codon_ring_id": null
+    "codon_ring_id": 3
   },
   {
     "id": 24,
@@ -400,12 +400,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Fù",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CTT",
+    "amino_acid": "Leucine",
     "i_ching_number": 24,
     "human_design_gate": 24,
     "programming_partner_id": 44,
-    "codon_ring_id": null
+    "codon_ring_id": 3
   },
   {
     "id": 25,
@@ -417,12 +417,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Wú Wàng",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CGA",
+    "amino_acid": "Arginine",
     "i_ching_number": 25,
     "human_design_gate": 25,
     "programming_partner_id": 46,
-    "codon_ring_id": null
+    "codon_ring_id": 7
   },
   {
     "id": 26,
@@ -434,12 +434,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Dà Chù",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "ACG",
+    "amino_acid": "Threonine",
     "i_ching_number": 26,
     "human_design_gate": 26,
     "programming_partner_id": 45,
-    "codon_ring_id": null
+    "codon_ring_id": 5
   },
   {
     "id": 27,
@@ -451,12 +451,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Yí",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CTG",
+    "amino_acid": "Leucine",
     "i_ching_number": 27,
     "human_design_gate": 27,
     "programming_partner_id": 28,
-    "codon_ring_id": null
+    "codon_ring_id": 3
   },
   {
     "id": 28,
@@ -468,12 +468,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Dà Guò",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GAC",
+    "amino_acid": "Aspartic acid",
     "i_ching_number": 28,
     "human_design_gate": 28,
     "programming_partner_id": 27,
-    "codon_ring_id": null
+    "codon_ring_id": 16
   },
   {
     "id": 29,
@@ -485,12 +485,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Kǎn",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GTC",
+    "amino_acid": "Valine",
     "i_ching_number": 29,
     "human_design_gate": 29,
     "programming_partner_id": 30,
-    "codon_ring_id": null
+    "codon_ring_id": 4
   },
   {
     "id": 30,
@@ -502,12 +502,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Lí",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CAG",
+    "amino_acid": "Glutamine",
     "i_ching_number": 30,
     "human_design_gate": 30,
     "programming_partner_id": 29,
-    "codon_ring_id": null
+    "codon_ring_id": 10
   },
   {
     "id": 31,
@@ -519,12 +519,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Xián",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TAC",
+    "amino_acid": "Tyrosine",
     "i_ching_number": 31,
     "human_design_gate": 31,
     "programming_partner_id": 41,
-    "codon_ring_id": null
+    "codon_ring_id": 17
   },
   {
     "id": 32,
@@ -536,12 +536,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Héng",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GAT",
+    "amino_acid": "Aspartic acid",
     "i_ching_number": 32,
     "human_design_gate": 32,
     "programming_partner_id": 42,
-    "codon_ring_id": null
+    "codon_ring_id": 16
   },
   {
     "id": 33,
@@ -553,12 +553,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Dùn",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TAA",
+    "amino_acid": "Stop",
     "i_ching_number": 33,
     "human_design_gate": 33,
     "programming_partner_id": 19,
-    "codon_ring_id": null
+    "codon_ring_id": 8
   },
   {
     "id": 34,
@@ -570,12 +570,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Dà Zhuàng",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "AAT",
+    "amino_acid": "Asparagine",
     "i_ching_number": 34,
     "human_design_gate": 34,
     "programming_partner_id": 20,
-    "codon_ring_id": null
+    "codon_ring_id": 18
   },
   {
     "id": 35,
@@ -587,12 +587,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Jìn",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TGG",
+    "amino_acid": "Tryptophan",
     "i_ching_number": 35,
     "human_design_gate": 35,
     "programming_partner_id": 5,
-    "codon_ring_id": null
+    "codon_ring_id": 19
   },
   {
     "id": 36,
@@ -604,12 +604,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Míng Yí",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CCT",
+    "amino_acid": "Proline",
     "i_ching_number": 36,
     "human_design_gate": 36,
     "programming_partner_id": 6,
-    "codon_ring_id": null
+    "codon_ring_id": 15
   },
   {
     "id": 37,
@@ -621,12 +621,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Jiā Rén",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CCA",
+    "amino_acid": "Proline",
     "i_ching_number": 37,
     "human_design_gate": 37,
     "programming_partner_id": 40,
-    "codon_ring_id": null
+    "codon_ring_id": 15
   },
   {
     "id": 38,
@@ -638,12 +638,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Kuí",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "AGG",
+    "amino_acid": "Arginine",
     "i_ching_number": 38,
     "human_design_gate": 38,
     "programming_partner_id": 39,
-    "codon_ring_id": null
+    "codon_ring_id": 7
   },
   {
     "id": 39,
@@ -655,12 +655,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Jiǎn",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TCC",
+    "amino_acid": "Serine",
     "i_ching_number": 39,
     "human_design_gate": 39,
     "programming_partner_id": 38,
-    "codon_ring_id": null
+    "codon_ring_id": 11
   },
   {
     "id": 40,
@@ -672,12 +672,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Xiè",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GGT",
+    "amino_acid": "Glycine",
     "i_ching_number": 40,
     "human_design_gate": 40,
     "programming_partner_id": 37,
-    "codon_ring_id": null
+    "codon_ring_id": 6
   },
   {
     "id": 41,
@@ -689,12 +689,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Sǔn",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "ATG",
+    "amino_acid": "Methionine",
     "i_ching_number": 41,
     "human_design_gate": 41,
     "programming_partner_id": 31,
-    "codon_ring_id": null
+    "codon_ring_id": 20
   },
   {
     "id": 42,
@@ -706,12 +706,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Yì",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CTA",
+    "amino_acid": "Leucine",
     "i_ching_number": 42,
     "human_design_gate": 42,
     "programming_partner_id": 32,
-    "codon_ring_id": null
+    "codon_ring_id": 3
   },
   {
     "id": 43,
@@ -723,12 +723,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Guài",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "AAC",
+    "amino_acid": "Asparagine",
     "i_ching_number": 43,
     "human_design_gate": 43,
     "programming_partner_id": 23,
-    "codon_ring_id": null
+    "codon_ring_id": 18
   },
   {
     "id": 44,
@@ -740,12 +740,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Gòu",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GAA",
+    "amino_acid": "Glutamic acid",
     "i_ching_number": 44,
     "human_design_gate": 44,
     "programming_partner_id": 24,
-    "codon_ring_id": null
+    "codon_ring_id": 21
   },
   {
     "id": 45,
@@ -757,12 +757,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Cuì",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TGC",
+    "amino_acid": "Cysteine",
     "i_ching_number": 45,
     "human_design_gate": 45,
     "programming_partner_id": 26,
-    "codon_ring_id": null
+    "codon_ring_id": 12
   },
   {
     "id": 46,
@@ -774,12 +774,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Shēng",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GCT",
+    "amino_acid": "Alanine",
     "i_ching_number": 46,
     "human_design_gate": 46,
     "programming_partner_id": 25,
-    "codon_ring_id": null
+    "codon_ring_id": 13
   },
   {
     "id": 47,
@@ -791,12 +791,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Kùn",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GGC",
+    "amino_acid": "Glycine",
     "i_ching_number": 47,
     "human_design_gate": 47,
     "programming_partner_id": 22,
-    "codon_ring_id": null
+    "codon_ring_id": 6
   },
   {
     "id": 48,
@@ -808,12 +808,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Jǐng",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GCC",
+    "amino_acid": "Alanine",
     "i_ching_number": 48,
     "human_design_gate": 48,
     "programming_partner_id": 21,
-    "codon_ring_id": null
+    "codon_ring_id": 13
   },
   {
     "id": 49,
@@ -825,12 +825,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Gé",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CAC",
+    "amino_acid": "Histidine",
     "i_ching_number": 49,
     "human_design_gate": 49,
     "programming_partner_id": 4,
-    "codon_ring_id": null
+    "codon_ring_id": 22
   },
   {
     "id": 50,
@@ -842,12 +842,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Dǐng",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GAG",
+    "amino_acid": "Glutamic acid",
     "i_ching_number": 50,
     "human_design_gate": 50,
     "programming_partner_id": 3,
-    "codon_ring_id": null
+    "codon_ring_id": 21
   },
   {
     "id": 51,
@@ -859,12 +859,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Zhèn",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CGT",
+    "amino_acid": "Arginine",
     "i_ching_number": 51,
     "human_design_gate": 51,
     "programming_partner_id": 57,
-    "codon_ring_id": null
+    "codon_ring_id": 7
   },
   {
     "id": 52,
@@ -876,12 +876,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Gèn",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TCG",
+    "amino_acid": "Serine",
     "i_ching_number": 52,
     "human_design_gate": 52,
     "programming_partner_id": 58,
-    "codon_ring_id": null
+    "codon_ring_id": 11
   },
   {
     "id": 53,
@@ -893,12 +893,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Jiàn",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TCA",
+    "amino_acid": "Serine",
     "i_ching_number": 53,
     "human_design_gate": 53,
     "programming_partner_id": 54,
-    "codon_ring_id": null
+    "codon_ring_id": 11
   },
   {
     "id": 54,
@@ -910,12 +910,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Guī Mèi",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "AGT",
+    "amino_acid": "Serine",
     "i_ching_number": 54,
     "human_design_gate": 54,
     "programming_partner_id": 53,
-    "codon_ring_id": null
+    "codon_ring_id": 11
   },
   {
     "id": 55,
@@ -927,12 +927,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Fēng",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CAT",
+    "amino_acid": "Histidine",
     "i_ching_number": 55,
     "human_design_gate": 55,
     "programming_partner_id": 59,
-    "codon_ring_id": null
+    "codon_ring_id": 22
   },
   {
     "id": 56,
@@ -944,12 +944,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Lǚ",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TAG",
+    "amino_acid": "Stop",
     "i_ching_number": 56,
     "human_design_gate": 56,
     "programming_partner_id": 60,
-    "codon_ring_id": null
+    "codon_ring_id": 8
   },
   {
     "id": 57,
@@ -961,12 +961,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Xùn",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GCA",
+    "amino_acid": "Alanine",
     "i_ching_number": 57,
     "human_design_gate": 57,
     "programming_partner_id": 51,
-    "codon_ring_id": null
+    "codon_ring_id": 13
   },
   {
     "id": 58,
@@ -978,12 +978,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Duì",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "AGC",
+    "amino_acid": "Serine",
     "i_ching_number": 58,
     "human_design_gate": 58,
     "programming_partner_id": 52,
-    "codon_ring_id": null
+    "codon_ring_id": 11
   },
   {
     "id": 59,
@@ -995,12 +995,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Huàn",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GTA",
+    "amino_acid": "Valine",
     "i_ching_number": 59,
     "human_design_gate": 59,
     "programming_partner_id": 55,
-    "codon_ring_id": null
+    "codon_ring_id": 4
   },
   {
     "id": 60,
@@ -1012,12 +1012,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Jié",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "ATC",
+    "amino_acid": "Isoleucine",
     "i_ching_number": 60,
     "human_design_gate": 60,
     "programming_partner_id": 56,
-    "codon_ring_id": null
+    "codon_ring_id": 14
   },
   {
     "id": 61,
@@ -1029,12 +1029,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Zhōng Fú",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "ATA",
+    "amino_acid": "Isoleucine",
     "i_ching_number": 61,
     "human_design_gate": 61,
     "programming_partner_id": 62,
-    "codon_ring_id": null
+    "codon_ring_id": 14
   },
   {
     "id": 62,
@@ -1046,12 +1046,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Xiǎo Guò",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "TAT",
+    "amino_acid": "Tyrosine",
     "i_ching_number": 62,
     "human_design_gate": 62,
     "programming_partner_id": 61,
-    "codon_ring_id": null
+    "codon_ring_id": 17
   },
   {
     "id": 63,
@@ -1063,12 +1063,12 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Jì Jì",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "CCC",
+    "amino_acid": "Proline",
     "i_ching_number": 63,
     "human_design_gate": 63,
     "programming_partner_id": 64,
-    "codon_ring_id": null
+    "codon_ring_id": 15
   },
   {
     "id": 64,
@@ -1080,11 +1080,11 @@
     ],
     "name": null,
     "i_ching_name_pinyin": "Wèi Jì",
-    "codon": null,
-    "amino_acid": null,
+    "codon": "GGG",
+    "amino_acid": "Glycine",
     "i_ching_number": 64,
     "human_design_gate": 64,
     "programming_partner_id": 63,
-    "codon_ring_id": null
+    "codon_ring_id": 6
   }
 ]

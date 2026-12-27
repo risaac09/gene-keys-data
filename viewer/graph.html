@@ -216,9 +216,10 @@ function draw() {
       class: bgClass
     });
 
-    // Codon ring fill (HSL based on ring id) overrides default
-    if (overlays.ring && h.codon_ring_id != null) {
-      bg.setAttribute("fill", ringPalette(h.codon_ring_id));
+    // Codon ring fill (HSL based on ring id) overrides default; a style, not an
+    // attribute, because the .cell-bg fill rule beats attributes
+    if (overlays.ring && h.codon_ring_id != null && !bgClass.includes("focused")) {
+      bg.style.fill = ringPalette(h.codon_ring_id);
     }
 
     g.appendChild(bg);

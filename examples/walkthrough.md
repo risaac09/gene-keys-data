@@ -11,7 +11,7 @@ pip install -r requirements.txt
 python examples/validate.py
 ```
 
-Two OK lines means schema + cross-entry invariants pass.
+An OK line for every data file means schema + cross-entry invariants pass.
 
 ## 1. load the structure
 
@@ -42,15 +42,15 @@ hexagrams loaded: 64
 fill rate by field:
   name                             0/64
   i_ching_name_pinyin             64/64
-  codon                            0/64
-  amino_acid                       0/64
+  codon                           64/64
+  amino_acid                      64/64
   i_ching_number                  64/64
   human_design_gate               64/64
-  programming_partner_id           0/64
-  codon_ring_id                    0/64
+  programming_partner_id          64/64
+  codon_ring_id                   64/64
 ```
 
-Three structural fields filled, five awaiting canonical contribution.
+Every structural field is filled. `name` waits on Gene Keys Publishing.
 
 ## 3. load the demo profiles
 

@@ -3,7 +3,7 @@
 // second load after the deploy. All paths are relative so the app works under
 // the GitHub Pages project prefix.
 
-const VERSION = "gk-app-v3";
+const VERSION = "gk-app-v4";
 
 const PRECACHE = [
   "./",
